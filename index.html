@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Well</title>
+<style>
+  :root { --nacht: #0c0818; --paneel: #181030; --goud: #ffc94a; --licht: #50dcf0; --tekst: #ece6ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: radial-gradient(circle at 50% 0, #2a1a55, var(--nacht) 60%) var(--nacht); color: var(--tekst);
+         font: 17px/1.6 system-ui, sans-serif; min-height: 100vh; }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 16px 56px; text-align: center; }
+  h1 { font-size: 56px; margin: 8px 0 0; color: var(--goud); letter-spacing: 3px; }
+  .sub { margin: 0 0 24px; color: var(--licht); }
+  img { width: 220px; max-width: 60%; image-rendering: pixelated; border-radius: 8px; box-shadow: 0 0 40px #50dcf055; }
+  .knop { display: inline-block; margin: 28px 0 8px; padding: 16px 34px; background: var(--goud); color: #24160a;
+          font-weight: 700; font-size: 20px; text-decoration: none; border-radius: 8px; border-bottom: 5px solid #a87618; }
+  .tweede { background: transparent; color: var(--licht); border: 2px solid var(--licht); font-size: 17px; padding: 11px 24px; }
+  .tweede:hover, .tweede:focus-visible { background: #50dcf022 !important; }
+  .knop:hover, .knop:focus-visible { background: #ffe080; }
+  small { display: block; opacity: .75; }
+  section { background: var(--paneel); border: 1px solid #3a2c6a; border-radius: 12px; padding: 8px 24px 16px; margin-top: 32px; text-align: left; }
+  h2 { color: var(--licht); font-size: 22px; }
+  li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>THE WELL</h1>
+  <p class="sub">Een verhaal in Minecraft: de oude put, de tempel en de Void</p>
+  <img src="deur.png" alt="De grote blauwe deur van de tempel">
+  <br>
+  <a class="knop" href="https://github.com/simonjoosten/the-well-download/releases/latest/download/The-Well.zip">Download The Well</a>
+  <small>Complete instance voor Prism Launcher &middot; Minecraft Java 26.3 &middot; ongeveer 170 MB</small>
+  <a class="knop tweede" href="https://github.com/simonjoosten/the-well-download/releases/latest/download/The-Well-mods.zip">Download alleen de mods</a>
+  <small>Heb je al een Fabric 26.3-instance? Dan heb je alleen dit nodig.</small>
+  <section>
+    <h2>Makkelijkst: de complete instance</h2>
+    <ol>
+      <li>Installeer <b>Prism Launcher</b> (gratis) en log in met je eigen <b>Minecraft Java</b>-account.</li>
+      <li>Klik hierboven op <b>Download The Well</b>. Pak het bestand <b>niet</b> uit.</li>
+      <li>Klik in Prism op <b>Add Instance</b> en dan op <b>Import</b>.</li>
+      <li>Kies <b>The-Well.zip</b>, klik op OK en start <b>The Well</b>.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Of: in je eigen instance zetten</h2>
+    <ol>
+      <li>Gebruik een instance met <b>Minecraft 26.3</b> en <b>Fabric</b> (loader 0.19.5 of nieuwer).</li>
+      <li>Klik op <b>Download alleen de mods</b> en <b>pak dit bestand wel uit</b>.</li>
+      <li>Klik in Prism met rechts op je instance: <b>Edit</b>, dan <b>Mods</b>, dan <b>Add file</b>.</li>
+      <li>Kies allebei de .jar-bestanden en start de instance.</li>
+    </ol>
+    <p>Speel je samen? Dan moeten jullie allebei dezelfde versie hebben.</p>
+  </section>
+  <small style="margin-top:24px">Zelfgemaakte mod. Niet van of verbonden met Mojang of Microsoft.</small>
+</main>
+</body>
+</html>
