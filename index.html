@@ -18,6 +18,9 @@
   .tweede { background: transparent; color: var(--licht); border: 2px solid var(--licht); font-size: 17px; padding: 11px 24px; }
   .tweede:hover, .tweede:focus-visible { background: #50dcf022 !important; }
   .knop:hover, .knop:focus-visible { background: #ffe080; }
+  .link { color: var(--licht); }
+  section .knop { margin: 0; font-size: 17px; padding: 11px 22px; }
+  li, p { overflow-wrap: anywhere; }
   small { display: block; opacity: .75; }
   section { background: var(--paneel); border: 1px solid #3a2c6a; border-radius: 12px; padding: 8px 24px 16px; margin-top: 32px; text-align: left; }
   h2 { color: var(--licht); font-size: 22px; }
@@ -30,29 +33,46 @@
   <p class="sub">Een verhaal in Minecraft: de oude put, de tempel en de Void</p>
   <img src="deur.png" alt="De grote blauwe deur van de tempel">
   <br>
-  <a class="knop" href="https://github.com/simonjoosten/the-well-download/releases/latest/download/The-Well.zip">Download The Well</a>
-  <small>Complete instance voor Prism Launcher &middot; Minecraft Java 26.3 &middot; ongeveer 170 MB</small>
-  <a class="knop tweede" href="https://github.com/simonjoosten/the-well-download/releases/latest/download/The-Well-mods.zip">Download alleen de mods</a>
-  <small>Heb je al een Fabric 26.3-instance? Dan heb je alleen dit nodig.</small>
+  <p>Kies de launcher die je gebruikt. Voor allemaal heb je <b>Minecraft Java</b> met een eigen account nodig.<br>De download is ongeveer 170 MB, voor <b>Minecraft 26.3</b>.</p>
   <section>
-    <h2>Makkelijkst: de complete instance</h2>
+    <h2>Prism Launcher of MultiMC</h2>
+    <p><a class="knop" href="https://github.com/simonjoosten/the-well-download/releases/latest/download/The-Well.zip">Download voor Prism</a></p>
     <ol>
-      <li>Installeer <b>Prism Launcher</b> (gratis) en log in met je eigen <b>Minecraft Java</b>-account.</li>
-      <li>Klik hierboven op <b>Download The Well</b>. Pak het bestand <b>niet</b> uit.</li>
-      <li>Klik in Prism op <b>Add Instance</b> en dan op <b>Import</b>.</li>
+      <li>Download het bestand en pak het <b>niet</b> uit.</li>
+      <li>Klik op <b>Add Instance</b> en dan op <b>Import</b>.</li>
       <li>Kies <b>The-Well.zip</b>, klik op OK en start <b>The Well</b>.</li>
     </ol>
   </section>
   <section>
-    <h2>Of: in je eigen instance zetten</h2>
+    <h2>Modrinth App</h2>
+    <p><a class="knop" href="https://github.com/simonjoosten/the-well-download/releases/latest/download/The-Well.mrpack">Download voor Modrinth</a></p>
     <ol>
-      <li>Gebruik een instance met <b>Minecraft 26.3</b> en <b>Fabric</b> (loader 0.19.5 of nieuwer).</li>
-      <li>Klik op <b>Download alleen de mods</b> en <b>pak dit bestand wel uit</b>.</li>
-      <li>Klik in Prism met rechts op je instance: <b>Edit</b>, dan <b>Mods</b>, dan <b>Add file</b>.</li>
-      <li>Kies allebei de .jar-bestanden en start de instance.</li>
+      <li>Download het bestand en pak het <b>niet</b> uit.</li>
+      <li>Klik in de Modrinth App op de <b>+</b> om een instance te maken.</li>
+      <li>Kies <b>importeren uit een bestand</b>, kies <b>The-Well.mrpack</b> en druk op Play.</li>
     </ol>
-    <p>Speel je samen? Dan moeten jullie allebei dezelfde versie hebben.</p>
   </section>
+  <section>
+    <h2>CurseForge App</h2>
+    <p><a class="knop" href="https://github.com/simonjoosten/the-well-download/releases/latest/download/The-Well-CurseForge.zip">Download voor CurseForge</a></p>
+    <ol>
+      <li>Download het bestand en pak het <b>niet</b> uit.</li>
+      <li>Kies bij Minecraft <b>Create Custom Profile</b> en dan <b>Import</b>.</li>
+      <li>Kies <b>The-Well-CurseForge.zip</b> en start het profiel.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Gewone Minecraft Launcher, of een eigen instance</h2>
+    <p><a class="knop" href="https://github.com/simonjoosten/the-well-download/releases/latest/download/The-Well-mods.zip">Download alleen de mods</a></p>
+    <ol>
+      <li>Download de <b>Fabric Installer</b> van <a class="link" href="https://fabricmc.net/use/installer/">fabricmc.net</a> en installeer Fabric voor <b>26.3</b>. Sluit eerst de Minecraft Launcher.</li>
+      <li><b>Pak The-Well-mods.zip uit.</b></li>
+      <li>Zet de twee .jar-bestanden in de map <b>mods</b>. Op Windows: druk op Windows+R, typ <b>%appdata%\.minecraft</b> en maak daar de map mods als die er niet is. Op een Mac: <b>~/Library/Application Support/minecraft/mods</b>.</li>
+      <li>Open de Minecraft Launcher, kies het profiel <b>fabric-loader</b> voor 26.3 en druk op Play.</li>
+    </ol>
+    <p><small>Heb je al andere mods in die map? Haal die er dan eerst uit, want ze kunnen botsen.</small></p>
+  </section>
+  <p>Speel je samen? Dan moeten jullie allebei dezelfde versie hebben. De launchers mogen verschillen.<br><small>Alleen voor Minecraft Java, niet voor Bedrock, telefoon of console.</small></p>
   <small style="margin-top:24px">Zelfgemaakte mod. Niet van of verbonden met Mojang of Microsoft.</small>
 </main>
 </body>
